@@ -2,9 +2,23 @@
 
 Electrical and Electronic Engineering · The University of Tokyo · [日本語](https://github.com/SAkashi17/SAkashi17/blob/main/README.ja.md)
 
-I build **computer vision systems** and study **computer architecture**. How much can a robot infer on board when it can’t afford to run a detector on every frame?
+I study **computer architecture** and build **on-device AI** systems. My projects range from a Japanese swipe keyboard that runs offline to a processor that can issue two instructions per cycle.
 
-[KV260](https://github.com/SAkashi17/KV260-Keyframe-Tracking)  ·  [RISC-V](https://github.com/SAkashi17/RV32-Dual-Issue)  ·  [Madoverse](https://github.com/SAkashi17/Madoverse)
+[ContraiLM](https://github.com/SAkashi17/ContraiLM) · [KV260](https://github.com/SAkashi17/KV260-Keyframe-Tracking) · [RISC-V](https://github.com/SAkashi17/RV32-Dual-Issue) · [Madoverse](https://github.com/SAkashi17/Madoverse)
+
+## [ContraiLM · Swipe typing for Japanese](https://github.com/SAkashi17/ContraiLM/blob/main/README.en.md)
+
+**AI course project** &nbsp; / &nbsp; Swift · Python · llama.cpp
+
+I built an iPhone keyboard that turns a swipe across Roman letters into Japanese text. Trace `mado wo aketa`, for example, and the keyboard can suggest **窓を開けた** (“I opened the window”). You can lift your finger mid-sentence and keep swiping. Recognition and conversion both run offline.
+
+![A recorded Japanese swipe on the left and a synthetic swipe on the right.](https://raw.githubusercontent.com/SAkashi17/ContraiLM/main/datasets/preview.png)
+
+*Left: my swipe for “I opened the window.” Right: a synthetic swipe for “I’m short of breath.”*
+
+I found that the decoder spent time looking up readings too long to fit in its dictionary. Skipping that step cut mean inference time **from 438 ms to 271 ms (38.2%)** on three long synthetic sentences tested on an iPhone 17 Pro Max.
+
+[How it works](https://github.com/SAkashi17/ContraiLM/blob/main/README.en.md) · [Swipe datasets](https://github.com/SAkashi17/ContraiLM/tree/main/datasets) · [Swift decoder](https://github.com/SAkashi17/ContraiLM/blob/main/nazori-ios/OnDevice/SentenceReader.swift)
 
 ## [Detect once, track eleven frames](https://github.com/SAkashi17/KV260-Keyframe-Tracking)
 
